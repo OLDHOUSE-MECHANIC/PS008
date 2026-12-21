@@ -1,0 +1,12 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int T, B1, B2, B3;
+    cin >> T;
+    while(T--){
+        cin >> B1 >> B2 >> B3;
+        (B1+B2+B3>1)?(cout << "Not now\n"):(cout<<"Water filling time\n");
+        
+    }
+}
