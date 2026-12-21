@@ -9,7 +9,7 @@ int main() {
 	    cin   >>  A[i];
 	    (A[i]%2==0)?(e++):(o++);
     }
-	(e>o)?(cout << "READY"):(cout << "NOT READY");
+	(e>o)?(cout << "READY FOR BATTLE"):(cout << "NOT READY");
 	return 0;
 }
 	
