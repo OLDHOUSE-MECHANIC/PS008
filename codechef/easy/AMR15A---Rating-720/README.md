@@ -118,7 +118,7 @@ NOT READY
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T05:54:39.557Z  
+**Submitted:** 2026-12-21T05:55:11.775Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -132,7 +132,7 @@ int main() {
 	    cin   >>  A[i];
 	    (A[i]%2==0)?(e++):(o++);
     }
-	(e>o)?(cout << "READY"):(cout << "NOT READY");
+	(e>o)?(cout << "READY FOR BATTLE"):(cout << "NOT READY");
 	return 0;
 }
 	
