@@ -65,7 +65,7 @@ Not now
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T06:05:11.234Z  
+**Submitted:** 2026-12-21T06:05:39.258Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -79,6 +79,7 @@ int main() {
         (B1+B2+B3>1)?(cout << "Not now\n"):(cout<<"Water filling time\n");
         
     }
+    return 0;
 }
 
 ```
